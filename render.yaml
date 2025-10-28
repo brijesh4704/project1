@@ -5,7 +5,7 @@ services:
     name: cars-frontend
     env: static
     plan: starter
-    repo: <YOUR_REPO_URL>
+    repo: https://github.com/brijesh4704/project1.git
     branch: main
     buildCommand: null
     staticPublishPath: frontend
