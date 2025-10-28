@@ -1,0 +1,11 @@
+# Sample render.yaml for deploying the frontend as a Static Site on Render.
+# Edit the name, repo, branch, and buildCommand before use.
+services:
+  - type: static
+    name: cars-frontend
+    env: static
+    plan: starter
+    repo: <YOUR_REPO_URL>
+    branch: main
+    buildCommand: null
+    staticPublishPath: frontend
